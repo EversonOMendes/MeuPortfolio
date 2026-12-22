@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
 import { NAV_ITEMS, SOCIAL_LINKS } from '../../data/portfolio.data';
 import { ScrollSpy } from '../../services/scroll-spy';
+import { ThemeService } from '../../services/theme';
 import { ScrollTo } from '../../../shared/directives/scroll-to';
 import { Icon } from '../../../shared/ui/icon/icon';
 
@@ -19,6 +20,7 @@ export class Header {
   protected readonly nav = NAV_ITEMS;
   protected readonly links = SOCIAL_LINKS;
   protected readonly active = inject(ScrollSpy).active;
+  protected readonly theme = inject(ThemeService);
 
   protected readonly scrolled = signal(false);
   protected readonly menuOpen = signal(false);

@@ -13,7 +13,9 @@ export type IconName =
   | 'check'
   | 'menu'
   | 'whatsapp'
-  | 'download';
+  | 'download'
+  | 'sun'
+  | 'moon';
 
 @Component({
   selector: 'app-icon',

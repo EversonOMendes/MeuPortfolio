@@ -6,7 +6,7 @@
   width: var(--tile);
   height: var(--tile);
   border-radius: 28%;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.6));
+  background: var(--tile-bg);
   border: 1px solid var(--chip-border);
   box-shadow: var(--glass-highlight);
   overflow: hidden;

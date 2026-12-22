@@ -37,7 +37,7 @@
   height: 60px;
   border-radius: 28%;
   border: 1px solid var(--chip-border);
-  background: linear-gradient(135deg, rgba(181, 83, 42, 0.16), rgba(255, 255, 255, 0.6));
+  background: linear-gradient(135deg, rgba(181, 83, 42, 0.16), var(--glass-fill));
   box-shadow: var(--glass-highlight);
   color: var(--accent);
   font-family: var(--font-display);
@@ -142,7 +142,7 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: #fff;
+  background: var(--surface-solid);
   border: 2px solid var(--text-3);
 }
 
