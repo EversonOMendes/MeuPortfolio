@@ -126,9 +126,9 @@
   gap: 10px;
   height: 46px;
   padding: 0 20px;
-  border: 1px solid var(--ink);
+  border: 1px solid #0a66c2;
   border-radius: 12px;
-  background: var(--ink);
+  background: #0a66c2;
   color: #fff;
   font-family: var(--font-display);
   font-size: 15px;
@@ -138,8 +138,8 @@
     border-color 0.2s ease;
 }
 .nav__connect:hover {
-  border-color: var(--ink-hover);
-  background: var(--ink-hover);
+  border-color: #004182;
+  background: #004182;
 }
 .nav__connect--mobile {
   display: none;
