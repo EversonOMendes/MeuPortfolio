@@ -19,7 +19,6 @@
     box-shadow 0.3s ease;
 }
 
-/* o blur fica no pseudo-elemento para o menu mobile poder ter o próprio vidro */
 .header::before {
   content: '';
   position: absolute;
