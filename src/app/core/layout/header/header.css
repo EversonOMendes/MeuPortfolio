@@ -26,7 +26,7 @@
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: var(--glass-bg);
+  background: var(--header-bg);
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
   transition: background 0.3s ease;
@@ -39,7 +39,7 @@
     0 18px 40px -20px rgba(var(--shadow-rgb), 0.28);
 }
 .header.is-scrolled::before {
-  background: var(--glass-bg-strong);
+  background: var(--header-bg-scrolled);
 }
 
 .header__inner {
@@ -235,7 +235,7 @@
     padding: 12px;
     border: 1px solid var(--chip-border);
     border-radius: 22px;
-    background: var(--glass-bg-strong);
+    background: var(--header-bg-scrolled);
     box-shadow: var(--glass-shadow);
     -webkit-backdrop-filter: var(--glass-blur);
     backdrop-filter: var(--glass-blur);
