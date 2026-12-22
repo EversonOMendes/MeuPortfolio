@@ -7,7 +7,7 @@ import { Button } from './button';
   imports: [Button],
   template: `
     <a appButton href="#x">Primário</a>
-    <button appButton variant="outline" size="sm" type="button">Outline</button>
+    <button appButton variant="glass" size="sm" type="button">Glass</button>
   `,
 })
 class Host {}
@@ -38,7 +38,7 @@ describe('Button', () => {
 
   it('aplica variante e tamanho informados', () => {
     const button = el.querySelector('button')!;
-    expect(button.classList).toContain('btn--outline');
+    expect(button.classList).toContain('btn--glass');
     expect(button.classList).toContain('btn--sm');
     expect(button.classList).not.toContain('btn--primary');
   });

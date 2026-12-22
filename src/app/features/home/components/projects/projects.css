@@ -9,7 +9,7 @@
   gap: 28px;
   padding: 28px 32px;
   background:
-    linear-gradient(110deg, rgba(181, 83, 42, 0.14), transparent 45%),
+    linear-gradient(110deg, rgba(var(--accent-rgb), 0.14), transparent 45%),
     var(--glass-bg);
 }
 

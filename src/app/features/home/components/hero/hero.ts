@@ -15,5 +15,4 @@ import { ScrollTo } from '../../../../shared/directives/scroll-to';
 })
 export class Hero {
   protected readonly photoLoaded = signal(false);
-  public nome: string = "everson";
 }

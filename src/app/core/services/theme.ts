@@ -4,7 +4,7 @@ import { Injectable, inject, signal } from '@angular/core';
 export type Theme = 'light' | 'dark';
 
 const STORAGE_KEY = 'theme';
-const THEME_COLOR: Record<Theme, string> = { light: '#e9ecef', dark: '#121417' };
+const THEME_COLOR: Record<Theme, string> = { light: '#e9ecef', dark: '#111214' };
 
 @Injectable({ providedIn: 'root' })
 export class ThemeService {

@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 
-export type ButtonVariant = 'primary' | 'outline' | 'ghost';
+export type ButtonVariant = 'primary' | 'glass' | 'ghost';
 export type ButtonSize = 'md' | 'sm';
 
 @Component({
@@ -11,7 +11,7 @@ export type ButtonSize = 'md' | 'sm';
   host: {
     class: 'btn',
     '[class.btn--primary]': "variant() === 'primary'",
-    '[class.btn--outline]': "variant() === 'outline'",
+    '[class.btn--glass]': "variant() === 'glass'",
     '[class.btn--ghost]': "variant() === 'ghost'",
     '[class.btn--sm]': "size() === 'sm'",
   },

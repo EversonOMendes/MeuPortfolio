@@ -11,12 +11,33 @@
 }
 
 .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-2);
   font-family: var(--font-display);
-  font-size: 15px;
-  font-weight: 500;
-  color: var(--text-3);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '/';
+  color: var(--accent);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 .eyebrow--accent {
   color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .eyebrow {
+    gap: 10px;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+  }
 }

@@ -54,25 +54,6 @@
 
 .modal__close {
   align-self: flex-start;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--chip-border);
-  border-radius: 50%;
-  background: var(--glass-fill);
-  box-shadow: var(--glass-highlight);
-  color: var(--text-2);
-  cursor: pointer;
-  transition:
-    color 0.2s,
-    border-color 0.2s,
-    background-color 0.2s;
-}
-.modal__close:hover {
-  color: var(--text);
-  border-color: var(--glass-border-hover);
-  background: var(--glass-fill-hover);
 }
 
 .modal__body {

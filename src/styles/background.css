@@ -1,0 +1,37 @@
+body::before,
+body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+}
+
+body::before {
+  inset: -20vmax;
+  background:
+    radial-gradient(circle at 15% 20%, var(--blob-1), transparent 30%),
+    radial-gradient(circle at 85% 15%, var(--blob-2), transparent 30%),
+    radial-gradient(circle at 75% 80%, var(--blob-3), transparent 30%),
+    radial-gradient(circle at 25% 85%, var(--blob-4), transparent 32%);
+  filter: blur(40px);
+  animation: aurora 38s ease-in-out infinite alternate;
+}
+
+body::after {
+  inset: 0;
+  opacity: 0.06;
+  mix-blend-mode: var(--grain-blend);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@keyframes aurora {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate3d(3vmax, -2vmax, 0) rotate(8deg) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-3vmax, 2vmax, 0) rotate(-6deg) scale(1);
+  }
+}

@@ -37,6 +37,7 @@
     var(--glass-highlight),
     0 18px 40px -20px rgba(var(--shadow-rgb), 0.28);
 }
+
 .header.is-scrolled::before {
   background: var(--header-bg-scrolled);
 }
@@ -49,11 +50,18 @@
   padding: 0 clamp(16px, 2.4vw, 36px);
 }
 
-.brand {
+.header__actions {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.brand {
+  display: flex;
   flex: none;
+  align-items: center;
+  gap: 18px;
 }
 
 .brand__mark {
@@ -72,11 +80,13 @@
   flex-direction: column;
   line-height: 1.2;
 }
+
 .brand__text strong {
   font-family: var(--font-display);
   font-size: 26px;
   font-weight: 500;
 }
+
 .brand__text small {
   color: var(--text-2);
   font-size: 16px;
@@ -94,7 +104,6 @@
 }
 
 .nav__link {
-  position: relative;
   padding: 10px 18px;
   border: 1px solid transparent;
   border-radius: 999px;
@@ -111,6 +120,7 @@
   color: var(--text);
   background: var(--glass-fill);
 }
+
 .nav__link.is-active {
   color: var(--text);
   font-weight: 500;
@@ -119,53 +129,40 @@
   box-shadow: var(--glass-highlight);
 }
 
-.nav__connect {
+.connect {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  height: 46px;
+  height: 44px;
   padding: 0 20px;
-  border: 1px solid #0a66c2;
-  border-radius: 12px;
-  background: #0a66c2;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(var(--linkedin-rgb), 0.82),
+    rgba(var(--linkedin-rgb), 0.96)
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.35),
+    0 10px 24px -14px rgba(var(--linkedin-rgb), 0.8);
   color: #fff;
   font-family: var(--font-display);
   font-size: 15px;
   font-weight: 500;
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
   transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease;
-}
-.nav__connect:hover {
-  border-color: #004182;
-  background: #004182;
-}
-.nav__connect--mobile {
-  display: none;
+    transform 0.2s ease,
+    background 0.2s ease;
 }
 
-.theme-toggle {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 44px;
-  height: 44px;
-  margin-right: -20px;
-  border: 1px solid var(--chip-border);
-  border-radius: 12px;
-  background: var(--glass-fill);
-  box-shadow: var(--glass-highlight);
-  color: var(--text-2);
-  cursor: pointer;
-  transition:
-    color 0.2s ease,
-    background-color 0.2s ease,
-    border-color 0.2s ease;
+.connect:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(180deg, rgba(var(--linkedin-rgb), 0.92), rgb(var(--linkedin-rgb)));
 }
-.theme-toggle:hover {
-  color: var(--text);
-  border-color: var(--glass-border-hover);
-  background: var(--glass-fill-hover);
+
+.connect--mobile {
+  display: none;
 }
 
 .menu-toggle {
@@ -173,16 +170,9 @@
   flex-direction: column;
   justify-content: center;
   gap: 5px;
-  width: 44px;
-  height: 44px;
-  margin-left: auto;
   padding: 0 11px;
-  border: 1px solid var(--chip-border);
-  border-radius: 14px;
-  background: var(--glass-fill);
-  box-shadow: var(--glass-highlight);
-  cursor: pointer;
 }
+
 .menu-toggle span {
   height: 2px;
   border-radius: 2px;
@@ -191,12 +181,15 @@
     transform 0.25s ease,
     opacity 0.25s ease;
 }
+
 .menu-toggle.is-open span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
+
 .menu-toggle.is-open span:nth-child(2) {
   opacity: 0;
 }
+
 .menu-toggle.is-open span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
@@ -205,6 +198,7 @@
   .brand__text small {
     display: none;
   }
+
   .nav__link {
     padding: 10px 12px;
     font-size: 15px;
@@ -212,21 +206,19 @@
 }
 
 @media (max-width: 960px) {
-  .header__inner > .nav__connect {
+  .header__actions > .connect {
     display: none;
   }
+
   .menu-toggle {
     display: flex;
-    margin-left: 0;
   }
-  .theme-toggle {
-    margin: 0 -20px 0 auto;
-  }
+
   .nav {
     position: absolute;
     top: calc(100% + 10px);
-    left: 0;
     right: 0;
+    left: 0;
     flex-direction: column;
     align-items: stretch;
     gap: 4px;
@@ -246,17 +238,20 @@
       transform 0.2s ease,
       visibility 0.2s;
   }
+
   .nav.is-open {
     visibility: visible;
     opacity: 1;
     transform: none;
   }
+
   .nav__link {
     padding: 14px 16px;
     border-radius: 14px;
     font-size: 17px;
   }
-  .nav__connect--mobile {
+
+  .connect--mobile {
     display: inline-flex;
     justify-content: center;
     margin-top: 10px;
@@ -268,9 +263,11 @@
     width: 64px;
     height: 30px;
   }
+
   .brand__divider {
     height: 38px;
   }
+
   .brand__text strong {
     font-size: 20px;
   }
