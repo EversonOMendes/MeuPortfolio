@@ -19,6 +19,18 @@
   gap: 16px;
 }
 
+.footer__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer__credits {
+  color: var(--text-3);
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+
 .footer__links {
   display: flex;
   align-items: center;

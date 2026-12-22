@@ -1,7 +1,10 @@
 <footer class="footer">
   <div class="container">
     <div class="footer__inner">
-      <span>&copy; {{ year }} Everson Mendes. Todos os direitos reservados.</span>
+      <div class="footer__info">
+        <span>&copy; {{ year }} Everson Mendes. Todos os direitos reservados.</span>
+        <small class="footer__credits">Design em glassmorphism · Feito com Angular</small>
+      </div>
       <div class="footer__links">
         <a [href]="links.whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp">
           <app-icon name="whatsapp" [size]="18" />
