@@ -17,7 +17,7 @@ main {
   padding: 10px 16px;
   border-radius: 8px;
   background: var(--accent);
-  color: #111;
+  color: #fff;
   font-weight: 600;
   transform: translateY(-160%);
   transition: transform 0.2s ease;

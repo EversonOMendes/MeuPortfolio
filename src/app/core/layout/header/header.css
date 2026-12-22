@@ -11,7 +11,7 @@
   isolation: isolate;
   max-width: calc(var(--max) - 48px);
   margin: 0 auto;
-  border: 1px solid var(--glass-border);
+  border: 1px solid var(--chip-border);
   border-radius: 24px;
   box-shadow: var(--glass-shadow);
   transition:
@@ -26,7 +26,7 @@
   inset: 0;
   z-index: -1;
   border-radius: inherit;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+  background: var(--glass-bg);
   -webkit-backdrop-filter: var(--glass-blur);
   backdrop-filter: var(--glass-blur);
   transition: background 0.3s ease;
@@ -36,10 +36,10 @@
   border-color: var(--glass-border-hover);
   box-shadow:
     var(--glass-highlight),
-    0 24px 48px -20px rgba(0, 0, 0, 0.7);
+    0 18px 40px -20px rgba(20, 25, 35, 0.28);
 }
 .header.is-scrolled::before {
-  background: linear-gradient(145deg, rgba(30, 30, 36, 0.62), rgba(20, 20, 24, 0.5));
+  background: var(--glass-bg-strong);
 }
 
 .header__inner {
@@ -91,7 +91,7 @@
   padding: 5px;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(28, 31, 36, 0.03);
 }
 
 .nav__link {
@@ -115,7 +115,7 @@
 .nav__link.is-active {
   color: var(--text);
   font-weight: 500;
-  border-color: var(--glass-border);
+  border-color: var(--chip-border);
   background: var(--glass-fill-hover);
   box-shadow: var(--glass-highlight);
 }
@@ -126,11 +126,10 @@
   gap: 10px;
   height: 46px;
   padding: 0 20px;
-  border: 1px solid rgba(242, 140, 30, 0.45);
-  border-radius: 999px;
-  background: rgba(242, 140, 30, 0.12);
-  box-shadow: var(--glass-highlight);
-  color: var(--text);
+  border: 1px solid var(--ink);
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
   font-family: var(--font-display);
   font-size: 15px;
   font-weight: 500;
@@ -138,12 +137,9 @@
     background-color 0.2s ease,
     border-color 0.2s ease;
 }
-.nav__connect app-icon {
-  color: var(--accent-2);
-}
 .nav__connect:hover {
-  border-color: var(--accent);
-  background: rgba(242, 140, 30, 0.22);
+  border-color: var(--ink-hover);
+  background: var(--ink-hover);
 }
 .nav__connect--mobile {
   display: none;
@@ -158,7 +154,7 @@
   height: 44px;
   margin-left: auto;
   padding: 0 11px;
-  border: 1px solid var(--glass-border);
+  border: 1px solid var(--chip-border);
   border-radius: 14px;
   background: var(--glass-fill);
   box-shadow: var(--glass-highlight);
@@ -209,9 +205,9 @@
     gap: 4px;
     margin: 0;
     padding: 12px;
-    border: 1px solid var(--glass-border);
+    border: 1px solid var(--chip-border);
     border-radius: 22px;
-    background: linear-gradient(145deg, rgba(34, 34, 40, 0.78), rgba(20, 20, 24, 0.72));
+    background: var(--glass-bg-strong);
     box-shadow: var(--glass-shadow);
     -webkit-backdrop-filter: var(--glass-blur);
     backdrop-filter: var(--glass-blur);
