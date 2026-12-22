@@ -3,12 +3,12 @@
   align-items: center;
   justify-content: center;
   gap: 12px;
-  height: 60px;
-  padding: 0 34px;
+  height: 56px;
+  padding: 0 30px;
   border-radius: 999px;
-  border: 1.5px solid transparent;
+  border: 1px solid transparent;
   font-family: var(--font-display);
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 500;
   line-height: 1;
   white-space: nowrap;
@@ -28,24 +28,32 @@
 }
 
 :host(.btn--primary) {
-  color: #121212;
+  color: #1a1206;
   font-weight: 600;
-  background: linear-gradient(180deg, var(--accent-2), var(--accent) 55%, var(--accent-deep));
-  box-shadow: 0 10px 30px -10px rgba(242, 140, 30, 0.6);
+  border-color: rgba(255, 210, 150, 0.6);
+  background: linear-gradient(180deg, rgba(255, 179, 71, 0.95), rgba(242, 140, 30, 0.92));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.12),
+    0 12px 28px -14px rgba(242, 140, 30, 0.7);
 }
 :host(.btn--primary:hover) {
   transform: translateY(-2px);
-  box-shadow: 0 16px 36px -10px rgba(242, 140, 30, 0.75);
+  background: linear-gradient(180deg, rgba(255, 190, 95, 1), rgba(245, 150, 40, 0.96));
 }
 
 :host(.btn--outline) {
   color: var(--text);
-  background: transparent;
-  border-color: rgba(255, 255, 255, 0.55);
+  border-color: var(--glass-border);
+  background: var(--glass-bg);
+  box-shadow: var(--glass-shadow);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
 }
 :host(.btn--outline:hover) {
-  border-color: var(--accent);
-  background: rgba(242, 140, 30, 0.08);
+  transform: translateY(-2px);
+  border-color: var(--glass-border-hover);
+  background: var(--glass-bg-strong);
 }
 
 :host(.btn--ghost) {
@@ -54,7 +62,7 @@
 }
 :host(.btn--ghost:hover) {
   color: var(--text);
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--glass-fill-hover);
 }
 
 :host(:disabled) {

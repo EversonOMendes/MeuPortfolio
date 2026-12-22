@@ -1,18 +1,18 @@
 :host {
   display: block;
   padding: var(--section-pad) 0;
-  background: radial-gradient(
-    ellipse 50% 70% at 50% 100%,
-    rgba(242, 140, 30, 0.14),
-    transparent 70%
-  );
 }
 
-.contact {
+.contact__panel {
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: clamp(36px, 6vw, 80px) clamp(20px, 5vw, 64px);
+  border-radius: 32px;
   text-align: center;
+  background:
+    radial-gradient(ellipse 60% 80% at 50% 120%, rgba(242, 140, 30, 0.2), transparent 70%),
+    var(--glass-bg);
 }
 
 .contact app-section-header {
@@ -40,7 +40,7 @@
 }
 
 .contact__phone a:hover {
-  color: var(--accent);
+  color: var(--accent-2);
 }
 
 .contact__actions {

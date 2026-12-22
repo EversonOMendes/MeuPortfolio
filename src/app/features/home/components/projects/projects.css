@@ -1,8 +1,6 @@
 :host {
   display: block;
   padding: var(--section-pad) 0;
-  background: var(--bg-2);
-  border-block: 1px solid var(--line);
 }
 
 .company {
@@ -10,11 +8,9 @@
   align-items: center;
   gap: 28px;
   padding: 28px 32px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
   background:
-    radial-gradient(ellipse 50% 120% at 0% 50%, rgba(242, 140, 30, 0.12), transparent 70%),
-    var(--surface);
+    linear-gradient(110deg, rgba(242, 140, 30, 0.14), transparent 45%),
+    var(--glass-bg);
 }
 
 .company__text {
@@ -23,7 +19,7 @@
 }
 
 .company__kicker {
-  color: var(--accent);
+  color: var(--accent-2);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.2em;

@@ -9,21 +9,22 @@
   flex-direction: column;
   gap: 18px;
   height: 100%;
-  padding: 26px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  padding: 28px;
   transition:
     border-color 0.25s ease,
     transform 0.25s ease,
+    background 0.25s ease,
     box-shadow 0.25s ease;
 }
 
 .pcard:hover,
 .pcard:focus-within {
-  border-color: rgba(242, 140, 30, 0.45);
+  border-color: var(--glass-border-hover);
+  background: var(--glass-bg-strong);
   transform: translateY(-4px);
-  box-shadow: 0 24px 48px -24px rgba(242, 140, 30, 0.35);
+  box-shadow:
+    var(--glass-highlight),
+    0 28px 56px -24px rgba(0, 0, 0, 0.7);
 }
 
 .pcard__head {
@@ -55,8 +56,9 @@
 }
 .pcard__tags li {
   padding: 5px 12px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--glass-border);
   border-radius: 999px;
+  background: var(--glass-fill);
   color: var(--text-2);
   font-size: 13px;
 }
@@ -69,7 +71,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: var(--accent);
+  color: var(--accent-2);
   font-weight: 600;
   cursor: pointer;
 }

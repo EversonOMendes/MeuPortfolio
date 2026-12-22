@@ -6,7 +6,7 @@
   <div class="companies">
     @for (exp of experiences; track exp.company) {
       @let isCurrent = !lastEnd(exp);
-      <article class="company" [class.is-current]="isCurrent">
+      <article class="company glass" [class.is-current]="isCurrent">
         <header class="company__head">
           @if (exp.logo) {
             <app-logo-tile [src]="exp.logo" [alt]="'Logo da ' + exp.company" [size]="60" />

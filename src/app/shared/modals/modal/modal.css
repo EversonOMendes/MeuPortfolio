@@ -2,17 +2,22 @@
   width: min(620px, calc(100vw - 32px));
   max-height: calc(100dvh - 48px);
   padding: 0;
-  border: 1px solid var(--line-strong);
-  border-radius: 20px;
-  background: linear-gradient(180deg, #1c1c20, #141416);
+  border: 1px solid var(--glass-border-hover);
+  border-radius: 28px;
+  background: linear-gradient(145deg, rgba(44, 44, 52, 0.72), rgba(22, 22, 26, 0.66));
   color: var(--text);
-  box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.8);
+  box-shadow:
+    var(--glass-highlight),
+    0 40px 80px -20px rgba(0, 0, 0, 0.8);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  backdrop-filter: blur(28px) saturate(170%);
   overflow: auto;
 }
 
 .modal::backdrop {
-  background: rgba(5, 5, 7, 0.72);
-  backdrop-filter: blur(6px);
+  background: rgba(5, 5, 7, 0.45);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .modal[open] {
@@ -53,18 +58,21 @@
   place-items: center;
   width: 40px;
   height: 40px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid var(--glass-border);
   border-radius: 50%;
-  background: transparent;
+  background: var(--glass-fill);
+  box-shadow: var(--glass-highlight);
   color: var(--text-2);
   cursor: pointer;
   transition:
     color 0.2s,
-    border-color 0.2s;
+    border-color 0.2s,
+    background-color 0.2s;
 }
 .modal__close:hover {
-  color: var(--accent);
-  border-color: var(--accent);
+  color: var(--text);
+  border-color: var(--glass-border-hover);
+  background: var(--glass-fill-hover);
 }
 
 .modal__body {
